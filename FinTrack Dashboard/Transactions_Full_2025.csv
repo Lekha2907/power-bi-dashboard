@@ -1,0 +1,119 @@
+Date,Item,Category,Payment_Method,Amount,Type
+2025-01-02,Salary,Income,Bank Transfer,89500,Income
+2025-01-05,Freelance Project,Income,Card,33088,Income
+2025-01-07,Entertainment,Expense,Bank Transfer,11531,Expense
+2025-01-10,Groceries,Expense,UPI,4969,Expense
+2025-01-12,Dining Out,Expense,Cash,21341,Expense
+2025-01-15,Rent,Expense,UPI,10411,Expense
+2025-01-20,Rent,Expense,UPI,22661,Expense
+2025-01-22,Electricity Bill,Expense,Cash,23929,Expense
+2025-01-25,Savings Deposit,Savings,Bank Transfer,13482,Savings
+2025-01-28,Fixed Deposit,Savings,Bank Transfer,19327,Savings
+2025-02-02,Salary,Income,Bank Transfer,90334,Income
+2025-02-05,Freelance Project,Income,Bank Transfer,25470,Income
+2025-02-07,Rent,Expense,UPI,4293,Expense
+2025-02-10,Electricity Bill,Expense,UPI,19838,Expense
+2025-02-12,Travel,Expense,Bank Transfer,22094,Expense
+2025-02-15,Dining Out,Expense,UPI,3156,Expense
+2025-02-18,Shopping,Expense,Cash,10195,Expense
+2025-02-20,Rent,Expense,Bank Transfer,22618,Expense
+2025-02-22,Electricity Bill,Expense,UPI,7784,Expense
+2025-02-25,Savings Deposit,Savings,Bank Transfer,8047,Savings
+2025-02-28,Savings Deposit,Savings,Bank Transfer,12141,Savings
+2025-03-02,Salary,Income,Bank Transfer,93894,Income
+2025-03-05,Freelance Project,Income,Card,21690,Income
+2025-03-07,Electricity Bill,Expense,Card,11022,Expense
+2025-03-10,Entertainment,Expense,Cash,21059,Expense
+2025-03-12,Groceries,Expense,UPI,4781,Expense
+2025-03-15,Travel,Expense,Bank Transfer,17475,Expense
+2025-03-18,Groceries,Expense,Bank Transfer,5928,Expense
+2025-03-20,Entertainment,Expense,Card,9911,Expense
+2025-03-22,Dining Out,Expense,Cash,9999,Expense
+2025-03-25,Mutual Fund,Savings,Bank Transfer,8948,Savings
+2025-03-28,Fixed Deposit,Savings,Bank Transfer,12859,Savings
+2025-04-02,Salary,Income,Bank Transfer,90687,Income
+2025-04-05,Freelance Project,Income,Card,38876,Income
+2025-04-07,Travel,Expense,Cash,13735,Expense
+2025-04-10,Medical,Expense,Bank Transfer,23897,Expense
+2025-04-12,Rent,Expense,Card,18837,Expense
+2025-04-15,Medical,Expense,UPI,21943,Expense
+2025-04-18,Travel,Expense,Card,11129,Expense
+2025-04-20,Medical,Expense,UPI,4476,Expense
+2025-04-22,Rent,Expense,Cash,8092,Expense
+2025-04-25,Mutual Fund,Savings,Bank Transfer,16561,Savings
+2025-04-28,Savings Deposit,Savings,Bank Transfer,19521,Savings
+2025-05-02,Salary,Income,Bank Transfer,88608,Income
+2025-05-05,Freelance Project,Income,UPI,25885,Income
+2025-05-12,Shopping,Expense,Cash,11545,Expense
+2025-05-15,Entertainment,Expense,Cash,21719,Expense
+2025-05-20,Rent,Expense,Bank Transfer,10564,Expense
+2025-05-22,Medical,Expense,UPI,7802,Expense
+2025-05-25,Mutual Fund,Savings,Bank Transfer,18822,Savings
+2025-05-28,Mutual Fund,Savings,Bank Transfer,12827,Savings
+2025-06-02,Salary,Income,Bank Transfer,92680,Income
+2025-06-05,Freelance Project,Income,Card,26410,Income
+2025-06-15,Groceries,Expense,UPI,20176,Expense
+2025-06-20,Shopping,Expense,Card,8786,Expense
+2025-06-22,Entertainment,Expense,Cash,14166,Expense
+2025-06-25,Savings Deposit,Savings,Bank Transfer,14893,Savings
+2025-06-28,Retirement Fund,Savings,Bank Transfer,8288,Savings
+2025-07-02,Salary,Income,Bank Transfer,87587,Income
+2025-07-05,Freelance Project,Income,Bank Transfer,28156,Income
+2025-07-07,Shopping,Expense,UPI,10355,Expense
+2025-07-12,Internet Bill,Expense,Cash,7290,Expense
+2025-07-15,Shopping,Expense,Card,2490,Expense
+2025-07-18,Rent,Expense,UPI,8468,Expense
+2025-07-20,Entertainment,Expense,Card,6015,Expense
+2025-07-22,Dining Out,Expense,Bank Transfer,6303,Expense
+2025-07-25,Savings Deposit,Savings,Bank Transfer,18906,Savings
+2025-07-28,Savings Deposit,Savings,Bank Transfer,10562,Savings
+2025-08-02,Salary,Income,Bank Transfer,87266,Income
+2025-08-05,Freelance Project,Income,UPI,23230,Income
+2025-08-10,Internet Bill,Expense,Card,18676,Expense
+2025-08-12,Entertainment,Expense,Cash,21360,Expense
+2025-08-18,Internet Bill,Expense,Card,17239,Expense
+2025-08-20,Internet Bill,Expense,Bank Transfer,9606,Expense
+2025-08-22,Travel,Expense,UPI,22472,Expense
+2025-08-25,Mutual Fund,Savings,Bank Transfer,18927,Savings
+2025-08-28,Savings Deposit,Savings,Bank Transfer,8057,Savings
+2025-09-02,Salary,Income,Bank Transfer,92737,Income
+2025-09-05,Freelance Project,Income,Cash,24837,Income
+2025-09-07,Shopping,Expense,Card,20641,Expense
+2025-09-10,Electricity Bill,Expense,Bank Transfer,5142,Expense
+2025-09-12,Entertainment,Expense,Card,15539,Expense
+2025-09-15,Electricity Bill,Expense,UPI,23274,Expense
+2025-09-18,Dining Out,Expense,Card,9276,Expense
+2025-09-20,Shopping,Expense,Card,13993,Expense
+2025-09-22,Rent,Expense,Card,12369,Expense
+2025-09-25,Fixed Deposit,Savings,Bank Transfer,12310,Savings
+2025-09-28,Mutual Fund,Savings,Bank Transfer,17774,Savings
+2025-10-02,Salary,Income,Bank Transfer,94337,Income
+2025-10-05,Freelance Project,Income,Card,29458,Income
+2025-10-10,Internet Bill,Expense,Cash,17624,Expense
+2025-10-12,Entertainment,Expense,Bank Transfer,16047,Expense
+2025-10-15,Entertainment,Expense,Cash,17750,Expense
+2025-10-18,Internet Bill,Expense,Cash,20754,Expense
+2025-10-20,Internet Bill,Expense,Bank Transfer,9264,Expense
+2025-10-22,Dining Out,Expense,Card,20240,Expense
+2025-10-25,Retirement Fund,Savings,Bank Transfer,10685,Savings
+2025-10-28,Fixed Deposit,Savings,Bank Transfer,9632,Savings
+2025-11-02,Salary,Income,Bank Transfer,85509,Income
+2025-11-05,Freelance Project,Income,Cash,27613,Income
+2025-11-07,Medical,Expense,Card,9678,Expense
+2025-11-10,Electricity Bill,Expense,UPI,18783,Expense
+2025-11-12,Electricity Bill,Expense,UPI,12810,Expense
+2025-11-15,Electricity Bill,Expense,Cash,4983,Expense
+2025-11-18,Entertainment,Expense,Bank Transfer,16767,Expense
+2025-11-20,Groceries,Expense,Bank Transfer,9753,Expense
+2025-11-22,Medical,Expense,Cash,23713,Expense
+2025-11-25,Savings Deposit,Savings,Bank Transfer,17345,Savings
+2025-11-28,Savings Deposit,Savings,Bank Transfer,19045,Savings
+2025-12-02,Salary,Income,Bank Transfer,86158,Income
+2025-12-05,Freelance Project,Income,Card,34914,Income
+2025-12-07,Electricity Bill,Expense,UPI,18164,Expense
+2025-12-10,Rent,Expense,Cash,4126,Expense
+2025-12-15,Medical,Expense,Bank Transfer,11926,Expense
+2025-12-18,Travel,Expense,Bank Transfer,19226,Expense
+2025-12-20,Internet Bill,Expense,Card,13126,Expense
+2025-12-25,Retirement Fund,Savings,Bank Transfer,16739,Savings
+2025-12-28,Fixed Deposit,Savings,Bank Transfer,15234,Savings
